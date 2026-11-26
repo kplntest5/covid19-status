@@ -2,7 +2,7 @@
 org = "gabilan"
 name = "covid19_status"
 version = "0.1.0"
-distribution = "2201.14.1"
+distribution = "2201.14.2"
 
 [build-options]
 observabilityIncluded = true
